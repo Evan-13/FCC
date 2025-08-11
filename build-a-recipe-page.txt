@@ -1,0 +1,34 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>How to make cookies</title>
+  <meta charset="utf-8">
+</head>
+<body>
+  <h1>How to make cookies</h1>
+  <p>Today i will show you how to make some delisous cookies, just follow along</p>
+  <h2>Ingredients</h2>
+   <ul>
+     <li>Flour</li>
+     <li>Butter</li>
+     <li>Brown Sugar</li>
+     <li>Granulated Sugar</li>
+     <li>Eggs</li>
+     <li>Baking Soda</li>
+     <li>Salt</li>
+     <li>Chocolate Chips</li>
+  <h2>Instructions</h2>
+   <ol>
+     <li>Cream Butter</li>
+     <li>Add Eggs</li>
+     <li>Add Flour</li>
+     <li>Add other ingredients</li>
+     <li>Bake until chewy and soft</li>
+<img src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" alt="3 eggs and a whisk">
+</body>
+</html>
+
+** end of index.html **
+

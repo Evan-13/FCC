@@ -1,0 +1,54 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Travel Agency Page</title>
+    <meta name="description" content="this website contains information about travel">
+  </head>
+  <body>
+  
+    <h1>Travel Destinations Around The World</h1>
+<p>This page will show you different   <em>travel options</em></p>
+   
+    <h2>Packages</h2>
+<p>Madrid-Spain - Banff, Canada - The Pyramids of Egypt</p>
+<ul>
+  <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+  <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+</ul>
+
+  <h2>Top Itineraries</h2>
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="Rome">
+    </a>
+    <figcaption>A beautiful picture of Rome</figcaption>
+    </figure>
+  
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="Mountains">
+    </a>
+    <figcaption> Beautiful mountains above the sky</figcaption>
+    </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="Ocean">
+    </a>
+    <figcaption>Beautiful blue ocean</figcaption>
+    </figure>
+
+
+
+
+
+
+
+ </body>
+ </html>   
+
+** end of index.html **
+
